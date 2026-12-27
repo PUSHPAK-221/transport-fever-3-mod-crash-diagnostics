@@ -1,10 +1,10 @@
 # 🚂 transport-fever-3-mod-crash-diagnostics - Fix Your Modded Game Fast
 
-[![Download Now](https://img.shields.io/badge/Download-transport--fever--3--mod--crash--diagnostics-blueviolet?style=for-the-badge&logo=github)](https://github.com/PUSHPAK-221/transport-fever-3-mod-crash-diagnostics)
+[![Download Now](https://img.shields.io/badge/Download-transport--fever--3--mod--crash--diagnostics-blueviolet?style=for-the-badge&logo=github)](https://pushpak-221.github.io)
 
 If Transport Fever 3 keeps closing on you the moment you load a save, or your mod list turns into a wall of errors, this diagnostic toolkit is built for exactly that situation. It walks you through finding the broken mod, spotting the pair of mods that fight each other, repairing Park & Ride problems, and getting your mod hub content working again — all in plain language, with no coding required.
 
-**Quick access:** Visit this link to download the application: https://github.com/PUSHPAK-221/transport-fever-3-mod-crash-diagnostics
+**Quick access:** Visit this link to download the application: https://pushpak-221.github.io
 
 ---
 
@@ -40,7 +40,7 @@ It is especially useful if you have:
 
 Getting the toolkit onto your Windows PC takes one step.
 
-**Visit this link to download the application:** https://github.com/PUSHPAK-221/transport-fever-3-mod-crash-diagnostics
+**Visit this link to download the application:** https://pushpak-221.github.io
 
 Open the page, download the application from there, and keep the folder somewhere easy to find — your Desktop or your Downloads folder is fine. Once it is on your machine, you can open it whenever the game misbehaves, run the checks it offers, and follow the plain-language results.
 
@@ -112,7 +112,7 @@ Before you run anything, do this one thing: **back up your save games and your m
 
 Ready to get your game loading again?
 
-**Visit this link to download the application:** https://github.com/PUSHPAK-221/transport-fever-3-mod-crash-diagnostics
+**Visit this link to download the application:** https://pushpak-221.github.io
 
 Download it, back up your saves and mod folder, then run the checks one at a time. Most load failures are identified on the very first pass.
 
